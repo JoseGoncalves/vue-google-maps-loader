@@ -41,14 +41,14 @@
 	},
 	"dependencies": {
 		"@sindresorhus/is": "^8.1.0",
-		"@types/google.maps": "^3.66.10"
+		"@types/google.maps": "^3.67.1"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"eslint": "^10.15.0",
-		"eslint-config-prettier": "^10.1.8",
-		"globals": "^17.14.0",
-		"prettier": "^3.10.1"
+		"eslint": "^10.16.0",
+		"eslint-config-prettier": "^10.2.0",
+		"globals": "^17.15.0",
+		"prettier": "^3.10.2"
 	},
 	"files": [
 		"src",
