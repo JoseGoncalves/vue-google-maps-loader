@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.4.1] - 2026-12-16
+
 ### Changed
 
 - Updated `@types/google.maps` to `^3.67.1`, ESLint to `^10.17.0`, `eslint-config-prettier` to `^10.2.0`, `globals` to `^17.15.0` and Prettier to `^3.10.3`.
@@ -151,7 +153,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release: `useGoogleMapsLoader(apiOptions, locale)`, a singleton composable returning `isAvailable` and `mapsPromise`, which reloads the Google Maps JavaScript API when the locale ref changes and removes the script, link, and style nodes the API injects into `<head>`.
 
-[unreleased]: https://github.com/JoseGoncalves/vue-google-maps-loader/compare/v2.4.0...HEAD
+[unreleased]: https://github.com/JoseGoncalves/vue-google-maps-loader/compare/v2.4.1...HEAD
+[2.4.1]: https://github.com/JoseGoncalves/vue-google-maps-loader/compare/v2.4.0...v2.4.1
 [2.4.0]: https://github.com/JoseGoncalves/vue-google-maps-loader/compare/v2.3.0...v2.4.0
 [2.3.0]: https://github.com/JoseGoncalves/vue-google-maps-loader/compare/v2.2.2...v2.3.0
 [2.2.2]: https://github.com/JoseGoncalves/vue-google-maps-loader/compare/v2.2.1...v2.2.2
