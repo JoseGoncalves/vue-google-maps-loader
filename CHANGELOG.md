@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated `@types/google.maps` to `^3.67.1`, ESLint to `^10.17.0`, `eslint-config-prettier` to `^10.2.0`, `globals` to `^17.15.0` and Prettier to `^3.10.3`.
+- The standalone README example now handles a failed load instead of throwing from its watcher.
+- Documented that `apiOptions.language` is overwritten by `locale`, and that `isAvailable` also turns `false` during a `reload()`.
+- Moved "Handling load errors" in the README after the usage examples.
+
 ## [2.4.0] - 2026-11-17
 
 ### Added
